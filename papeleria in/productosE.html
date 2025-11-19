@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos Escolares - Papelería Innovart</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ead9f7;
+      margin: 0;
+      padding: 0;
+      color: #1c028a;
+    }
+
+    header {
+      background-color: #15005e;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .titulo {
+      text-align: center;
+      background-color: #d9caff;
+      color: #15005e;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 40px auto 10px;
+      width: 80%;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      justify-content: center;
+      max-width: 1100px;
+      margin: 30px auto 50px;
+      padding: 0 20px;
+    }
+
+    .producto {
+      background-color: #ffffff;
+      border: 2px solid #1c028a;
+      border-radius: 12px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+      transition: all 0.3s ease;
+    }
+
+    .producto:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 14px rgba(0,0,0,0.25);
+    }
+
+    .producto img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .producto h3 {
+      font-size: 1.1rem;
+      color: #15005e;
+      margin-bottom: 8px;
+    }
+
+    .producto p {
+      color: #333;
+      font-size: 0.9rem;
+    }
+
+    .volver {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .volver a {
+      text-decoration: none;
+      background-color: #15005e;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .volver a:hover {
+      background-color: #3b1ca7;
+    }
+
+    footer {
+      background-color: #15005e;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Productos Escolares</header>
+
+  <div class="titulo">Productos Escolares</div>
+
+  <section class="productos">
+
+    <div class="producto">
+      <img src="imagenes/lapizDibujo12.jpeg">
+      <h3>Lápiz de dibujo</h3>
+      <p>Perfecto para trazos precisos y sombreados en trabajos escolares y artísticos.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/lapiz rojo.jpeg">
+      <h3>Lápiz rojo</h3>
+      <p>Ideal para correcciones, subrayados y trabajos escolares.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/lapiz entrenador.jpeg">
+      <h3>Lápiz entrenador</h3>
+      <p>Diseñado para niños pequeños, ayuda a mejorar la postura de escritura.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/lapiz azul.jpeg">
+      <h3>Lápiz azul</h3>
+      <p>Color azul intenso perfecto para resaltar y escribir de forma creativa.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/lapiz 2 2-1.jpeg">
+      <h3>Lápiz 2 2-1</h3>
+      <p>Lápiz de uso escolar, recomendado para escritura diaria.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/lapices HB2.jpeg">
+      <h3>Lápices HB2</h3>
+      <p>Clásicos y duraderos, ideales para escribir y realizar dibujos básicos.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/plumaSemigel.jpeg">
+      <h3>Pluma SemiGel</h3>
+      <p>Tinta suave y fluida que facilita la escritura con comodidad.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/plumas0.4mm25.jpeg">
+      <h3>Pluma 0.4 mm</h3>
+      <p>Punta delgada que permite detalles finos y escritura precisa.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/plumaPuntamedia.jpeg">
+      <h3>Pluma punta media</h3>
+      <p>Punta estándar para escritura clara y uniforme en cualquier tipo de papel.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/plumaGrip.jpeg">
+      <h3>Pluma grip</h3>
+      <p>Incluye agarre ergonómico para mayor comodidad al escribir.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/cuaderno100.jpeg">
+      <h3>Cuaderno 100 hojas</h3>
+      <p>Resistente y práctico, ideal para tareas escolares y apuntes diarios.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/cuadernoAzul.jpeg">
+      <h3>Cuaderno italiano 100 hojas</h3>
+      <p>Diseño elegante con hojas de alta calidad para una escritura suave.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/juegoGeometria.jpeg">
+      <h3>Juego de geometría</h3>
+      <p>Incluye regla, escuadras y transportador, perfecto para matemáticas.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/reglaFiguras.jpeg">
+      <h3>Regla con figuras geométricas</h3>
+      <p>Herramienta multifuncional ideal para trazos creativos y educativos.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/sacapuntas.jpeg">
+      <h3>Sacapuntas</h3>
+      <p>Compacto y eficiente, deja las puntas de los lápices bien afiladas.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/sacapuntas corazon.jpeg">
+      <h3>Sacapuntas de corazón</h3>
+      <p>Diseño decorativo y funcional, perfecto para estudiantes.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/cajapunta0.8.jpeg">
+      <h3>Plumas 0.8 mm</h3>
+      <p>Punta gruesa para trazos más marcados y escritura llamativa.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/pegamento escolar.jpeg">
+      <h3>Pegamento escolar</h3>
+      <p>Fácil de aplicar, ideal para trabajos manuales y escolares.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/gomas factis.jpeg">
+      <h3>Gomas Factis</h3>
+      <p>Suaves y precisas, borran sin dañar la hoja ni dejar residuos.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/colores12.jpeg">
+      <h3>Colores paquete de 12</h3>
+      <p>Set básico con colores brillantes para tareas y proyectos escolares.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/colores 0.4.jpeg">
+      <h3>Colores 0.4</h3>
+      <p>Colores delgados ideales para detalles finos en dibujos.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/crayones de cera.jpeg">
+      <h3>Crayones de cera</h3>
+      <p>Fáciles de usar, perfectos para colorear y trabajos creativos.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/crayones jumbo.jpeg">
+      <h3>Crayones jumbo</h3>
+      <p>Gruesos y resistentes, ideales para niños pequeños.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/colores pencil.jpeg">
+      <h3>Colores Pencil</h3>
+      <p>Colores suaves con buena pigmentación para dibujos vibrantes.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/plumon pizzaron.jpeg">
+      <h3>Plumones de pizarrón</h3>
+      <p>Escritura clara y borrado fácil; ideales para uso escolar.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/marcadores.jpeg">
+      <h3>Marcadores</h3>
+      <p>Colores intensos perfectos para carteles, apuntes y manualidades.</p>
+    </div>
+
+    <div class="producto">
+      <img src="imagenes/plastilina.jpeg">
+      <h3>Plastilina</h3>
+      <p>Flexible y moldeable, ideal para actividades creativas infantiles.</p>
+    </div>
+
+</section>
+
+
+  <div class="volver">
+    <a href="productos.html">← Volver a Productos</a>
+  </div>
+
+  <footer>
+    © 2025 Papelería Innovart | Los Heroes Cuarta Seccion Lote Negocio, Los Heroes Tecamac, 55764 Ojo de Agua, Méx. • 5598353841 / +52 1 55 7415 0010 • inovart2025@gmail.com
+  </footer>
+
+</body>
+</html>
+

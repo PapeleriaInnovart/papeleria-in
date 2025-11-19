@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ubicación y Galería | Papelería Innovart</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Encabezado principal -->
+  <header class="top-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="imagenes/papelogo.jpeg" alt="Logo Innovart" class="logo" />
+        <div class="brand-text">
+          <div class="brand-name">PAPELERÍA</div>
+          <div class="brand-name main">INNOVART</div>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="#" class="social-link insta">
+          <img src="imagenes/logoinsta.png" alt="Instagram">
+        </a>
+        <a href="#" class="social-link face">
+          <img src="imagenes/logoF.png" alt="Facebook">
+        </a>
+      </div>
+    </div>
+
+    <!-- Menú de navegación -->
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="nosotros.html" class="nav-link">Nosotros</a>
+        <a href="productos.html" class="nav-link">Productos</a>
+        <a href="pedidos.html" class="nav-link">Pedidos / Cotizaciones</a>
+        <a href="ubicacion.html" class="nav-link active">Ubicación y Galería</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- SECCIÓN DE UBICACIÓN -->
+  <section class="ubicacion-section">
+    <h2>📍 Nuestra Ubicación</h2>
+    <p class="ubicacion-descripcion">Encuéntranos en el corazón de la ciudad.  
+    Visítanos y descubre todo lo que Papelería Innovart tiene para ti.  
+    A continuación puedes ver nuestra ubicación en el mapa o abrirla directamente en Google Maps.</p>
+
+    <div class="ubicacion-box">
+      <iframe 
+        src="https://www.google.com/maps/place/PAPELERA+INNOVART/@19.638467,-99.0480502,18z/data=!4m6!3m5!1s0x85d1f3000e84972f:0x992f937f681e5313!8m2!3d19.6383163!4d-99.0468001!16s%2Fg%2F11xvd4k82w?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D"
+        allowfullscreen="" loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"
+        class="mapa-iframe"></iframe>
+    </div>
+
+    <a href="https://www.google.com/maps/place/PAPELERA+INNOVART/@19.638467,-99.0480502,18z/data=!4m6!3m5!1s0x85d1f3000e84972f:0x992f937f681e5313!8m2!3d19.6383163!4d-99.0468001!16s%2Fg%2F11xvd4k82w?entry=ttu&g_ep=EgoyMDI1MTEwNC4xIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn-mapa">Ver en Google Maps</a>
+  </section>
+
+  <!-- SECCIÓN DE GALERÍA -->
+  <section class="galeria-section">
+    <h2>🖼️ Galería de Nuestra Papelería</h2>
+    <p>Conoce un poco más de nuestro espacio y productos disponibles.</p>
+
+    <div class="galeria-grid">
+      <div class="galeria-item"><img src="imagenes/galeria1.jpg" alt="Interior de la papelería"></div>
+      <div class="galeria-item"><img src="imagenes/galeria2.jpg" alt="Estantes de productos escolares"></div>
+      <div class="galeria-item"><img src="imagenes/galeria3.jpg" alt="Materiales de oficina"></div>
+      <div class="galeria-item"><img src="imagenes/galeria4.jpg" alt="Decoraciones creativas"></div>
+      <div class="galeria-item"><img src="imagenes/galeria5.jpg" alt="Mostrador Innovart"></div>
+      <div class="galeria-item"><img src="imagenes/galeria6.jpg" alt="Clientes felices"></div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Papelería Innovart</div>
+      <div>Ubicación • Teléfono • correo@innovart.com</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
